@@ -39,3 +39,8 @@ Proje üzerinde kullanılan GPIO yapılandırması aşağıdadır:
 - **PWM Control:** Servo motorun kapak açma açısı ve buzzer'ın ses frekansı için PWM (Sinyal Genişlik Modülasyonu) kullanılmıştır.
 - **Distance Calculation:** Ses dalgalarının gidiş-dönüş süresi hesaplanarak mesafe ölçümü yapılmış, belirli eşik değerlerine (threshold) göre fonksiyonlar tetiklenmiştir.
 - **GPIO Management:** BCM pin modu tercih edilerek esnek bir pin kontrolü sağlanmıştır.
+
+
+
+https://github.com/user-attachments/assets/52ffc720-6aa5-4e37-954a-6bcc73cf9e19
+
